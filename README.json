@@ -84,10 +84,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T20:25:25Z",
-            "open_issues": 2964,
+            "open_issues": 2966,
             "owner": "Genymobile",
             "repo": "scrcpy",
-            "stars": 155925,
+            "stars": 156001,
             "topics": [
               "android",
               "c",
@@ -122,11 +122,11 @@
                 "id": 31792824,
                 "language": "Dart",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T16:28:10Z",
-                "open_issues": 13678,
+                "last_commit": "2026-11-28T00:53:00Z",
+                "open_issues": 13685,
                 "owner": "flutter",
                 "repo": "flutter",
-                "stars": 181570,
+                "stars": 181368,
                 "topics": [
                   "android",
                   "app-framework",
@@ -202,7 +202,7 @@
                 "open_issues": 65,
                 "owner": "go-flutter-desktop",
                 "repo": "go-flutter",
-                "stars": 5931,
+                "stars": 5930,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -294,7 +294,7 @@
             "open_issues": 1176,
             "owner": "BVLC",
             "repo": "caffe",
-            "stars": 34548,
+            "stars": 34547,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -319,7 +319,7 @@
             "open_issues": 699,
             "owner": "Theano",
             "repo": "Theano",
-            "stars": 10018,
+            "stars": 10015,
             "topics": []
           },
           "first_seen": "2026-08-28T18:37:00.593Z"
@@ -397,10 +397,10 @@
             "language": "Python",
             "license": "BSD-2-Clause",
             "last_commit": "2026-11-25T17:01:08Z",
-            "open_issues": 1848,
+            "open_issues": 1849,
             "owner": "numba",
             "repo": "numba",
-            "stars": 11227,
+            "stars": 11228,
             "topics": [
               "compiler",
               "cuda",
@@ -544,7 +544,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:32:54.785Z",
+    "last_updated": "2026-11-28T15:25:29.885Z",
     "original_repository_info": {
       "archived": false,
       "description": "Chrome OS Guide",
