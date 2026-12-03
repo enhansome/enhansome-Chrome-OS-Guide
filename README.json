@@ -84,10 +84,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-12-01T19:59:51Z",
-            "open_issues": 2965,
+            "open_issues": 2966,
             "owner": "Genymobile",
             "repo": "scrcpy",
-            "stars": 156296,
+            "stars": 156424,
             "topics": [
               "android",
               "c",
@@ -123,11 +123,11 @@
                 "id": 31792824,
                 "language": "Dart",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-02T01:52:49Z",
-                "open_issues": 13702,
+                "last_commit": "2026-12-03T06:55:43Z",
+                "open_issues": 13710,
                 "owner": "flutter",
                 "repo": "flutter",
-                "stars": 181526,
+                "stars": 181576,
                 "topics": [
                   "android",
                   "app-framework",
@@ -175,7 +175,7 @@
                 "open_issues": 421,
                 "owner": "alibaba",
                 "repo": "flutter_boost",
-                "stars": 7191,
+                "stars": 7192,
                 "topics": [
                   "android",
                   "dart",
@@ -203,7 +203,7 @@
                 "open_issues": 65,
                 "owner": "go-flutter-desktop",
                 "repo": "go-flutter",
-                "stars": 5929,
+                "stars": 5930,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -236,7 +236,7 @@
                 "open_issues": 43,
                 "owner": "lukepighetti",
                 "repo": "fluro",
-                "stars": 3707,
+                "stars": 3706,
                 "topics": [
                   "flutter",
                   "flutter-routing",
@@ -320,7 +320,7 @@
             "open_issues": 699,
             "owner": "Theano",
             "repo": "Theano",
-            "stars": 10017,
+            "stars": 10018,
             "topics": []
           },
           "first_seen": "2026-08-28T18:37:00.593Z"
@@ -375,7 +375,7 @@
             "open_issues": 521,
             "owner": "yahoo",
             "repo": "CMAK",
-            "stars": 11909,
+            "stars": 11910,
             "topics": [
               "big-data",
               "cluster-management",
@@ -397,11 +397,11 @@
             "id": 3659275,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-01T16:34:20Z",
-            "open_issues": 1853,
+            "last_commit": "2026-12-02T17:33:39Z",
+            "open_issues": 1856,
             "owner": "numba",
             "repo": "numba",
-            "stars": 11229,
+            "stars": 11230,
             "topics": [
               "compiler",
               "cuda",
@@ -455,11 +455,11 @@
                 "id": 51007072,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T15:19:57Z",
+                "last_commit": "2026-12-03T03:02:55Z",
                 "open_issues": 4,
                 "owner": "xen-project",
                 "repo": "xen",
-                "stars": 865,
+                "stars": 864,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:37:00.593Z"
@@ -518,10 +518,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-02-28T16:30:21Z",
-                "open_issues": 2607,
+                "open_issues": 2608,
                 "owner": "microsoft",
                 "repo": "azuredatastudio",
-                "stars": 7671,
+                "stars": 7672,
                 "topics": [
                   "azure",
                   "azure-data-studio",
@@ -545,7 +545,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T02:07:44.565Z",
+    "last_updated": "2026-12-03T07:01:08.393Z",
     "original_repository_info": {
       "archived": false,
       "description": "Chrome OS Guide",
